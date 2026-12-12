@@ -1,0 +1,2 @@
+Install Git
+Install Python
